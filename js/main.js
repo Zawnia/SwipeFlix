@@ -1,4 +1,3 @@
-// js/main.js
 
 document.addEventListener('DOMContentLoaded', () => {
   // On récupère les éléments HTML
@@ -10,8 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const boutonRefus = document.getElementById('bouton-refus');
   const boutonPasVu = document.getElementById('bouton-pasvu');
 
-  let filmsData = []; // Pour stocker tous les films
-  let filmIndexActuel = 0; // Pour savoir quel film on affiche
+  let filmsData = []; 
+  let filmIndexActuel = 0; // id du film qu'on affiche
 
   // 1. CHARGER LES DONNÉES
   fetch('js/data.json')
