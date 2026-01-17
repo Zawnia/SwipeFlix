@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ajouter un film - SwipeFlix</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/png" href="assets/img/icone.png" />
+  </head>
+  <body>
+    <header class="entete-site">
+      <div class="logo"></div>
+      <div class="titre-page">Ajouter un film</div>
+    </header>
+
+    <main style="padding: 2rem; max-width: 600px; margin: 0 auto;">
+      <div style="margin-bottom: 2rem;">
+        <a href="index.html" style="color: #fff; text-decoration: none;">← Retour</a>
+        <a href="catalogue.html" style="color: #fff; text-decoration: none; margin-left: 2rem;">Catalogue</a>
+      </div>
+
+      <form id="form-film" style="background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 8px;">
+        <h2 style="color: #fff; margin-top: 0;">Nouveau film</h2>
+        
+        <div style="margin-bottom: 1rem;">
+          <label style="color: #fff; display: block; margin-bottom: 0.5rem;">ID *</label>
+          <input type="number" name="id" required style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Titre *</label>
+          <input type="text" name="title" required style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Date de sortie</label>
+          <input type="date" name="releaseDate" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Durée</label>
+          <input type="text" name="duration" placeholder="ex: 2h 30m" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Synopsis</label>
+          <textarea name="synopsis" rows="4" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none; resize: vertical;"></textarea>
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Tags (séparés par des virgules)</label>
+          <input type="text" name="tags" placeholder="ex: thriller, drama, action" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label style="color: #fff; display: block; margin-bottom: 0.5rem;">URL Poster</label>
+          <input type="text" name="posterImage" placeholder="/assets/img/posters/..." style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label style="color: #fff; display: block; margin-bottom: 0.5rem;">URL Bannière</label>
+          <input type="text" name="bannerImage" placeholder="/assets/img/banners/..." style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Note IMDb</label>
+          <input type="number" step="0.1" name="imdb" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Note Allociné</label>
+          <input type="number" step="0.1" name="allocine" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+        </div>
+
+        <button type="submit" style="width: 100%; padding: 1rem; background: #e50914; color: #fff; border: none; border-radius: 4px; font-size: 1rem; cursor: pointer; font-weight: bold;">
+          Ajouter le film
+        </button>
+      </form>
+
+      <div id="message" style="margin-top: 1rem; padding: 1rem; border-radius: 4px; display: none;"></div>
+    </main>
+
+    <script>
+      document.getElementById('form-film').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const formData = new FormData(e.target);
+        
+        // Construire l'objet film
+        const film = {
+          id: parseInt(formData.get('id')),
+          title: formData.get('title'),
+          releaseDate: formData.get('releaseDate') || '',
+          duration: formData.get('duration') || '',
+          synopsis: formData.get('synopsis') || '',
+          tags: formData.get('tags') ? formData.get('tags').split(',').map(t => t.trim()) : [],
+          posterImage: formData.get('posterImage') || '',
+          bannerImage: formData.get('bannerImage') || '',
+          ratings: {
+            imdb: parseFloat(formData.get('imdb')) || 0,
+            "Allociné": parseFloat(formData.get('allocine')) || 0
+          },
+          cast: [],
+          details: {
+            director: [],
+            screenwriter: [],
+            budget: '',
+            boxOffice: ''
+          }
+        };
+        
+        try {
+          const response = await fetch('/api/films', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(film)
+          });
+          
+          const result = await response.json();
+          
+          const messageDiv = document.getElementById('message');
+          if (response.ok) {
+            messageDiv.style.display = 'block';
+            messageDiv.style.background = 'rgba(0,255,0,0.2)';
+            messageDiv.style.color = '#0f0';
+            messageDiv.textContent = 'Film ajouté avec succès !';
+            e.target.reset();
+          } else {
+            messageDiv.style.display = 'block';
+            messageDiv.style.background = 'rgba(255,0,0,0.2)';
+            messageDiv.style.color = '#f00';
+            messageDiv.textContent = 'Erreur: ' + (result.message || 'Erreur inconnue');
+          }
+        } catch (error) {
+          const messageDiv = document.getElementById('message');
+          messageDiv.style.display = 'block';
+          messageDiv.style.background = 'rgba(255,0,0,0.2)';
+          messageDiv.style.color = '#f00';
+          messageDiv.textContent = 'Erreur: ' + error.message;
+        }
+      });
+    </script>
+  </body>
+</html>

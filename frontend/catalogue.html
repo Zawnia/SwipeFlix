@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalogue - SwipeFlix</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/png" href="assets/img/icone.png" />
+  </head>
+  <body>
+    <header class="entete-site">
+      <div class="logo"></div>
+      <div class="titre-page">Catalogue</div>
+    </header>
+
+    <main style="padding: 2rem; max-width: 1200px; margin: 0 auto;">
+      <div style="margin-bottom: 2rem;">
+        <a href="index.html" style="color: #fff; text-decoration: none;">← Retour</a>
+        <button id="btn-afficher-form" style="margin-left: 2rem; padding: 0.5rem 1rem; background: #e50914; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">
+          + Ajouter un film
+        </button>
+      </div>
+
+      <div id="form-container" style="display: none; margin-bottom: 2rem; background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 8px;">
+        <form id="form-film">
+          <h2 style="color: #fff; margin-top: 0;">Nouveau film</h2>
+
+          <div style="margin-bottom: 1rem;">
+            <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Titre *</label>
+            <input type="text" name="title" required style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+          </div>
+
+          <div style="margin-bottom: 1rem;">
+            <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Date de sortie</label>
+            <input type="date" name="releaseDate" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+          </div>
+
+          <div style="margin-bottom: 1rem;">
+            <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Durée</label>
+            <input type="text" name="duration" placeholder="ex: 2h 30m" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+          </div>
+
+          <div style="margin-bottom: 1rem;">
+            <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Synopsis</label>
+            <textarea name="synopsis" rows="4" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none; resize: vertical;"></textarea>
+          </div>
+
+          <div style="margin-bottom: 1rem;">
+            <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Tags (séparés par des virgules)</label>
+            <input type="text" name="tags" placeholder="ex: thriller, drama, action" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+          </div>
+
+          <div style="margin-bottom: 1rem;">
+            <label style="color: #fff; display: block; margin-bottom: 0.5rem;">URL Poster *</label>
+            <input type="url" name="posterImage" placeholder="https://example.com/poster.jpg ou /assets/img/posters/..." required style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+          </div>
+
+          <div style="margin-bottom: 1rem;">
+            <label style="color: #fff; display: block; margin-bottom: 0.5rem;">URL Bannière</label>
+            <input type="url" name="bannerImage" placeholder="https://example.com/banner.jpg ou /assets/img/banners/..." style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+          </div>
+
+          <div style="margin-bottom: 1rem;">
+            <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Note IMDb</label>
+            <input type="number" step="0.1" name="imdb" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+          </div>
+
+          <div style="margin-bottom: 1rem;">
+            <label style="color: #fff; display: block; margin-bottom: 0.5rem;">Note Allociné</label>
+            <input type="number" step="0.1" name="allocine" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+          </div>
+
+          <div style="display: flex; gap: 1rem;">
+            <button type="submit" style="flex: 1; padding: 1rem; background: #e50914; color: #fff; border: none; border-radius: 4px; font-size: 1rem; cursor: pointer; font-weight: bold;">
+              Ajouter le film
+            </button>
+            <button type="button" id="btn-cacher-form" style="padding: 1rem; background: #666; color: #fff; border: none; border-radius: 4px; font-size: 1rem; cursor: pointer;">
+              Annuler
+            </button>
+          </div>
+        </form>
+
+        <div id="message" style="margin-top: 1rem; padding: 1rem; border-radius: 4px; display: none;"></div>
+      </div>
+      
+      <div id="catalogue-container" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1.5rem;">
+        <p>Chargement...</p>
+      </div>
+    </main>
+
+    <script>
+      // Fonction pour charger et afficher les films
+      function chargerFilms() {
+        fetch('/api/films')
+          .then(response => response.json())
+          .then(films => {
+            const container = document.getElementById('catalogue-container');
+            container.innerHTML = '';
+            
+            films.forEach(film => {
+              const corrigerChemin = (path) => {
+                if (!path) return '';
+                // Si c'est une URL absolue (http:// ou https://), on la garde telle quelle
+                if (path.startsWith('http://') || path.startsWith('https://')) {
+                  return path;
+                }
+                // Sinon, on supprime le premier caractère (/) pour les chemins relatifs
+                return path.substring(1);
+              };
+              const posterUrl = corrigerChemin(film.posterImage);
+              
+              const card = document.createElement('div');
+              card.style.cursor = 'pointer';
+              card.style.textAlign = 'center';
+              card.innerHTML = `
+                <a href="film-detail.html?id=${film.id}" style="text-decoration: none; color: inherit;">
+                  <img src="${posterUrl}" alt="${film.title}" style="width: 100%; border-radius: 8px; margin-bottom: 0.5rem;">
+                  <h3 style="color: #fff; margin: 0.5rem 0; font-size: 1rem;">${film.title}</h3>
+                </a>
+              `;
+              container.appendChild(card);
+            });
+          })
+          .catch(error => {
+            console.error('Erreur:', error);
+            document.getElementById('catalogue-container').innerHTML = '<p>Erreur de chargement</p>';
+          });
+      }
+
+      // Charger les films au démarrage
+      chargerFilms();
+
+      // Gestion de l'affichage/masquage du formulaire
+      const btnAfficherForm = document.getElementById('btn-afficher-form');
+      const btnCacherForm = document.getElementById('btn-cacher-form');
+      const formContainer = document.getElementById('form-container');
+
+      btnAfficherForm.addEventListener('click', () => {
+        formContainer.style.display = 'block';
+      });
+
+      btnCacherForm.addEventListener('click', () => {
+        formContainer.style.display = 'none';
+        document.getElementById('form-film').reset();
+        document.getElementById('message').style.display = 'none';
+      });
+
+      // Gestion de la soumission du formulaire
+      document.getElementById('form-film').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const formData = new FormData(e.target);
+        
+        const film = {
+          title: formData.get('title'),
+          releaseDate: formData.get('releaseDate') || '',
+          duration: formData.get('duration') || '',
+          synopsis: formData.get('synopsis') || '',
+          tags: formData.get('tags') ? formData.get('tags').split(',').map(t => t.trim()) : [],
+          posterImage: formData.get('posterImage') || '',
+          bannerImage: formData.get('bannerImage') || '',
+          ratings: {
+            imdb: parseFloat(formData.get('imdb')) || 0,
+            "Allociné": parseFloat(formData.get('allocine')) || 0
+          },
+          cast: [],
+          details: {
+            director: [],
+            screenwriter: [],
+            budget: '',
+            boxOffice: ''
+          }
+        };
+        
+        try {
+          const response = await fetch('/api/films', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(film)
+          });
+          
+          const result = await response.json();
+          const messageDiv = document.getElementById('message');
+          
+          if (response.ok) {
+            messageDiv.style.display = 'block';
+            messageDiv.style.background = 'rgba(0,255,0,0.2)';
+            messageDiv.style.color = '#0f0';
+            messageDiv.textContent = 'Film ajouté avec succès !';
+            e.target.reset();
+            
+            // Rafraîchir la liste des films
+            chargerFilms();
+            
+            // Masquer le formulaire après 2 secondes
+            setTimeout(() => {
+              formContainer.style.display = 'none';
+              messageDiv.style.display = 'none';
+            }, 2000);
+          } else {
+            messageDiv.style.display = 'block';
+            messageDiv.style.background = 'rgba(255,0,0,0.2)';
+            messageDiv.style.color = '#f00';
+            messageDiv.textContent = 'Erreur: ' + (result.message || 'Erreur inconnue');
+          }
+        } catch (error) {
+          const messageDiv = document.getElementById('message');
+          messageDiv.style.display = 'block';
+          messageDiv.style.background = 'rgba(255,0,0,0.2)';
+          messageDiv.style.color = '#f00';
+          messageDiv.textContent = 'Erreur: ' + error.message;
+        }
+      });
+    </script>
+  </body>
+</html>

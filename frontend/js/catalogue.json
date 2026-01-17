@@ -1,0 +1,1052 @@
+[
+  {
+    "id": 1,
+    "title": "Memories of Murder",
+    "releaseDate": "2003-04-25",
+    "duration": "2h 11m",
+    "posterImage": "/assets/img/posters/memories-of-murder-poster.jpg",
+    "bannerImage": "/assets/img/banners/memories-of-murder-banner.jpg",
+    "synopsis": "Dans la Corée rurale des années 1980, deux enquêteurs traquent un tueur en série. Méthodes brutales et intuition s’opposent aux procédures modernes. Le doute ronge l’équipe tandis que les preuves se dérobent.",
+    "tags": ["thriller", "neo-noir", "true-crime", "asia", "police-procedural", "atmospheric"],
+    "ratings": {
+      "imdb": 8.1,
+      "Allociné": 4.3
+    },
+    "cast": [
+      {
+        "name": "Song Kang-ho",
+        "role": "Detective Park Doo-man",
+        "img": "/assets/img/cast/song-kang-ho.jpg"
+      },
+      {
+        "name": "Kim Sang-kyung",
+        "role": "Detective Seo Tae-yoon",
+        "img": "/assets/img/cast/kim-sang-kyung.jpg"
+      },
+      {
+        "name": "Kim Roe-ha",
+        "role": "Detective Cho Yong-koo",
+        "img": "/assets/img/cast/kim-roe-ha.jpg"
+      },
+      {
+        "name": "Park Hae-il",
+        "role": "Park Hyeon-gyu",
+        "img": "/assets/img/cast/park-hae-il.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Bong Joon-ho"],
+      "screenwriter": ["Bong Joon-ho", "Shim Sung-bo"],
+      "budget": "$2,800,000",
+      "boxOffice": "$1,900,000"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Zodiac",
+    "releaseDate": "2007-03-02",
+    "duration": "2h 37m",
+    "posterImage": "/assets/img/posters/zodiac-poster.jpg",
+    "bannerImage": "/assets/img/banners/zodiac-banner.jpg",
+    "synopsis": "San Francisco, fin des années 1960. Un dessinateur et des journalistes obsédés enquêtent sur le tueur du Zodiaque. Les pistes se multiplient, les certitudes s’effritent. L’obsession dévore les vies.",
+    "tags": ["thriller", "procedural", "newspaper", "serial-killer", "70s", "long"],
+    "ratings": {
+      "imdb": 7.7,
+      "Allociné": 4.1
+    },
+    "cast": [
+      {
+        "name": "Jake Gyllenhaal",
+        "role": "Robert Graysmith",
+        "img": "/assets/img/cast/jake-gyllenhaal.jpg"
+      },
+      {
+        "name": "Robert Downey Jr.",
+        "role": "Paul Avery",
+        "img": "/assets/img/cast/robert-downey-jr.jpg"
+      },
+      {
+        "name": "Mark Ruffalo",
+        "role": "Inspecteur David Toschi",
+        "img": "/assets/img/cast/mark-ruffalo.jpg"
+      },
+      {
+        "name": "Chloë Sevigny",
+        "role": "Melanie",
+        "img": "/assets/img/cast/chloe-sevigny.jpg"
+      }
+    ],
+    "details": {
+      "director": ["David Fincher"],
+      "screenwriter": ["James Vanderbilt"],
+      "budget": "$65,000,000",
+      "boxOffice": "$84,700,000"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Incendies",
+    "releaseDate": "2010-09-17",
+    "duration": "2h 11m",
+    "posterImage": "/assets/img/posters/incendies-poster.jpg",
+    "bannerImage": "/assets/img/banners/incendies-banner.jpg",
+    "synopsis": "Des jumeaux canadiens partent au Moyen-Orient pour percer le secret de leur mère défunte. Les pistes familiales révèlent une tragédie d’une ampleur inattendue. La mémoire devient une quête de vérité.",
+    "tags": ["drama", "war", "family", "mystery", "adaptation", "canada"],
+    "ratings": {
+      "imdb": 8.3,
+      "Allociné": 4.2
+    },
+    "cast": [
+      {
+        "name": "Lubna Azabal",
+        "role": "Nawal Marwan",
+        "img": "/assets/img/cast/lubna-azabal.jpg"
+      },
+      {
+        "name": "Mélissa Désormeaux-Poulin",
+        "role": "Jeanne Marwan",
+        "img": "/assets/img/cast/melissa-desormeaux-poulin.jpg"
+      },
+      {
+        "name": "Maxim Gaudette",
+        "role": "Simon Marwan",
+        "img": "/assets/img/cast/maxim-gaudette.jpg"
+      },
+      {
+        "name": "Rémy Girard",
+        "role": "Maître Lebel",
+        "img": "/assets/img/cast/remy-girard.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Denis Villeneuve"],
+      "screenwriter": ["Denis Villeneuve", "Wajdi Mouawad"],
+      "budget": "$6,500,000",
+      "boxOffice": "$16,100,000"
+    }
+  },
+  {
+    "id": 4,
+    "title": "Mademoiselle",
+    "releaseDate": "2016-06-01",
+    "duration": "2h 25m",
+    "posterImage": "/assets/img/posters/mademoiselle-poster.jpg",
+    "bannerImage": "/assets/img/banners/mademoiselle-banner.jpg",
+    "synopsis": "Une pickpocket est engagée pour duper une riche héritière. Entre manipulations, désir et trahisons, les rôles basculent. Un jeu d’illusions sensuel et cruel.",
+    "tags": ["thriller", "romance", "period-piece", "asia", "twist", "psychological"],
+    "ratings": {
+      "imdb": 8.1,
+      "Allociné": 4.3
+    },
+    "cast": [
+      {
+        "name": "Kim Min-hee",
+        "role": "Lady Hideko",
+        "img": "/assets/img/cast/kim-min-hee.jpg"
+      },
+      {
+        "name": "Kim Tae-ri",
+        "role": "Sook-hee",
+        "img": "/assets/img/cast/kim-tae-ri.jpg"
+      },
+      {
+        "name": "Ha Jung-woo",
+        "role": "Comte Fujiwara",
+        "img": "/assets/img/cast/ha-jung-woo.jpg"
+      },
+      {
+        "name": "Cho Jin-woong",
+        "role": "Kouzuki",
+        "img": "/assets/img/cast/cho-jin-woong.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Park Chan-wook"],
+      "screenwriter": ["Park Chan-wook", "Chung Seo-kyung"],
+      "budget": "$8,800,000",
+      "boxOffice": "$38,600,000"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Une séparation",
+    "releaseDate": "2011-03-16",
+    "duration": "2h 03m",
+    "posterImage": "/assets/img/posters/une-separation-poster.jpg",
+    "bannerImage": "/assets/img/banners/une-separation-banner.jpg",
+    "synopsis": "Un couple iranien se déchire entre divorce et devoir filial. Un incident domestique entraîne un procès moral. Les vérités s’entrechoquent sans manichéisme.",
+    "tags": ["drama", "courtroom", "family", "ethics", "iran", "realist"],
+    "ratings": {
+      "imdb": 8.3,
+      "Allociné": 4.3
+    },
+    "cast": [
+      {
+        "name": "Peyman Moaadi",
+        "role": "Nader",
+        "img": "/assets/img/cast/peyman-moaadi.jpg"
+      },
+      {
+        "name": "Leila Hatami",
+        "role": "Simin",
+        "img": "/assets/img/cast/leila-hatami.jpg"
+      },
+      {
+        "name": "Sareh Bayat",
+        "role": "Razieh",
+        "img": "/assets/img/cast/sareh-bayat.jpg"
+      },
+      {
+        "name": "Shahab Hosseini",
+        "role": "Hodjat",
+        "img": "/assets/img/cast/shahab-hosseini.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Asghar Farhadi"],
+      "screenwriter": ["Asghar Farhadi"],
+      "budget": "$800,000",
+      "boxOffice": "$24,000,000"
+    }
+  },
+  {
+    "id": 6,
+    "title": "La vie des autres",
+    "releaseDate": "2006-03-23",
+    "duration": "2h 17m",
+    "posterImage": "/assets/img/posters/la-vie-des-autres-poster.jpg",
+    "bannerImage": "/assets/img/banners/la-vie-des-autres-banner.jpg",
+    "synopsis": "RDA, 1984. Un officier de la Stasi espionne un écrivain et son amante. L’écoute le transforme et fissure sa loyauté. La surveillance devient conscience.",
+    "tags": ["drama", "political", "cold-war", "germany", "surveillance", "award-winning"],
+    "ratings": {
+      "imdb": 8.4,
+      "Allociné": 4.4
+    },
+    "cast": [
+      {
+        "name": "Ulrich Mühe",
+        "role": "Gerd Wiesler",
+        "img": "/assets/img/cast/ulrich-muhe.jpg"
+      },
+      {
+        "name": "Sebastian Koch",
+        "role": "Georg Dreyman",
+        "img": "/assets/img/cast/sebastian-koch.jpg"
+      },
+      {
+        "name": "Martina Gedeck",
+        "role": "Christa-Maria Sieland",
+        "img": "/assets/img/cast/martina-gedeck.jpg"
+      },
+      {
+        "name": "Ulrich Tukur",
+        "role": "Anton Grubitz",
+        "img": "/assets/img/cast/ulrich-tukur.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Florian Henckel von Donnersmarck"],
+      "screenwriter": ["Florian Henckel von Donnersmarck"],
+      "budget": "$2,000,000",
+      "boxOffice": "$77,300,000"
+    }
+  },
+  {
+    "id": 7,
+    "title": "La Cité de Dieu",
+    "releaseDate": "2002-08-30",
+    "duration": "2h 10m",
+    "posterImage": "/assets/img/posters/cite-de-dieu-poster.jpg",
+    "bannerImage": "/assets/img/banners/cite-de-dieu-banner.jpg",
+    "synopsis": "Dans une favela de Rio, deux enfants prennent des chemins opposés. L’un devient photographe, l’autre caïd. Le destin s’écrit au rythme de la violence.",
+    "tags": ["crime", "coming-of-age", "latin-america", "gangs", "based-on-true-events", "stylized"],
+    "ratings": {
+      "imdb": 8.6,
+      "Allociné": 4.5
+    },
+    "cast": [
+      {
+        "name": "Alexandre Rodrigues",
+        "role": "Buscapé (Rocket)",
+        "img": "/assets/img/cast/alexandre-rodrigues.jpg"
+      },
+      {
+        "name": "Leandro Firmino",
+        "role": "Zé Pequeno (Li'l Zé)",
+        "img": "/assets/img/cast/leandro-firmino.jpg"
+      },
+      {
+        "name": "Seu Jorge",
+        "role": "Mané Galinha (Knockout Ned)",
+        "img": "/assets/img/cast/seu-jorge.jpg"
+      },
+      {
+        "name": "Alice Braga",
+        "role": "Angélica",
+        "img": "/assets/img/cast/alice-braga.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Fernando Meirelles", "Kátia Lund"],
+      "screenwriter": ["Bráulio Mantovani"],
+      "budget": "$3,300,000",
+      "boxOffice": "$30,600,000"
+    }
+  },
+  {
+    "id": 8,
+    "title": "Dans ses yeux",
+    "releaseDate": "2009-08-13",
+    "duration": "2h 09m",
+    "posterImage": "/assets/img/posters/dans-ses-yeux-poster.jpg",
+    "bannerImage": "/assets/img/banners/dans-ses-yeux-banner.jpg",
+    "synopsis": "Un greffier retraité rouvre une affaire non élucidée. Le passé resurgit entre amour, justice et obsession. La vérité se cache dans les regards.",
+    "tags": ["thriller", "mystery", "romance", "argentina", "courtroom", "twist"],
+    "ratings": {
+      "imdb": 8.2,
+      "Allociné": 4.2
+    },
+    "cast": [
+      {
+        "name": "Ricardo Darín",
+        "role": "Benjamín Espósito",
+        "img": "/assets/img/cast/ricardo-darin.jpg"
+      },
+      {
+        "name": "Soledad Villamil",
+        "role": "Irene Menéndez Hastings",
+        "img": "/assets/img/cast/soledad-villamil.jpg"
+      },
+      {
+        "name": "Guillermo Francella",
+        "role": "Pablo Sandoval",
+        "img": "/assets/img/cast/guillermo-francella.jpg"
+      },
+      {
+        "name": "Pablo Rago",
+        "role": "Ricardo Morales",
+        "img": "/assets/img/cast/pablo-rago.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Juan José Campanella"],
+      "screenwriter": ["Juan José Campanella", "Eduardo Sacheri"],
+      "budget": "$2,000,000",
+      "boxOffice": "$34,300,000"
+    }
+  },
+  {
+    "id": 9,
+    "title": "La Chasse",
+    "releaseDate": "2012-10-25",
+    "duration": "1h 55m",
+    "posterImage": "/assets/img/posters/la-chasse-poster.jpg",
+    "bannerImage": "/assets/img/banners/la-chasse-banner.jpg",
+    "synopsis": "Un instituteur danois est accusé à tort d’un acte odieux. La communauté bascule dans l’hystérie. L’amitié et la réputation vacillent au bord du gouffre.",
+    "tags": ["drama", "psychological", "society", "scandinavia", "false-accusation", "ethics"],
+    "ratings": {
+      "imdb": 8.3,
+      "Allociné": 4.1
+    },
+    "cast": [
+      {
+        "name": "Mads Mikkelsen",
+        "role": "Lucas",
+        "img": "/assets/img/cast/mads-mikkelsen.jpg"
+      },
+      {
+        "name": "Thomas Bo Larsen",
+        "role": "Theo",
+        "img": "/assets/img/cast/thomas-bo-larsen.jpg"
+      },
+      {
+        "name": "Annika Wedderkopp",
+        "role": "Klara",
+        "img": "/assets/img/cast/annika-wedderkopp.jpg"
+      },
+      {
+        "name": "Susse Wold",
+        "role": "Grethe",
+        "img": "/assets/img/cast/susse-wold.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Thomas Vinterberg"],
+      "screenwriter": ["Thomas Vinterberg", "Tobias Lindholm"],
+      "budget": "$3,800,000",
+      "boxOffice": "$16,100,000"
+    }
+  },
+  {
+    "id": 10,
+    "title": "Une affaire de famille",
+    "releaseDate": "2018-06-08",
+    "duration": "2h 01m",
+    "posterImage": "/assets/img/posters/une-affaire-de-famille-poster.jpg",
+    "bannerImage": "/assets/img/banners/une-affaire-de-famille-banner.jpg",
+    "synopsis": "À Tokyo, une famille vivote de petits larcins et recueille une fillette maltraitée. Les liens choisis rivalisent avec les liens du sang. La tendresse cache des secrets.",
+    "tags": ["drama", "family", "japan", "slice-of-life", "palme-d-or", "humanist"],
+    "ratings": {
+      "imdb": 7.9,
+      "Allociné": 4.2
+    },
+    "cast": [
+      {
+        "name": "Lily Franky",
+        "role": "Osamu",
+        "img": "/assets/img/cast/lily-franky.jpg"
+      },
+      {
+        "name": "Sakura Andō",
+        "role": "Nobuyo",
+        "img": "/assets/img/cast/sakura-ando.jpg"
+      },
+      {
+        "name": "Mayu Matsuoka",
+        "role": "Aki",
+        "img": "/assets/img/cast/mayu-matsuoka.jpg"
+      },
+      {
+        "name": "Jyo Kairi",
+        "role": "Shota",
+        "img": "/assets/img/cast/jyo-kairi.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Hirokazu Kore-eda"],
+      "screenwriter": ["Hirokazu Kore-eda"],
+      "budget": "$3,500,000",
+      "boxOffice": "$72,800,000"
+    }
+  },
+  {
+    "id": 11,
+    "title": "The Strangers",
+    "releaseDate": "2016-05-12",
+    "duration": "2h 36m",
+    "posterImage": "/assets/img/posters/the-wailing-poster.jpg",
+    "bannerImage": "/assets/img/banners/the-wailing-banner.jpg",
+    "synopsis": "Dans un village coréen, une série de morts mystérieuses déclenche la panique. Un policier dépassé cherche la cause entre superstition et rationalité. Le mal reste insaisissable.",
+    "tags": ["horror", "mystery", "folklore", "asia", "possession", "slow-burn"],
+    "ratings": {
+      "imdb": 7.4,
+      "Allociné": 3.9
+    },
+    "cast": [
+      {
+        "name": "Kwak Do-won",
+        "role": "Jong-goo",
+        "img": "/assets/img/cast/kwak-do-won.jpg"
+      },
+      {
+        "name": "Hwang Jung-min",
+        "role": "Il-gwang",
+        "img": "/assets/img/cast/hwang-jung-min.jpg"
+      },
+      {
+        "name": "Chun Woo-hee",
+        "role": "Moo-myeong",
+        "img": "/assets/img/cast/chun-woo-hee.jpg"
+      },
+      {
+        "name": "Kim Hwan-hee",
+        "role": "Hyo-jin",
+        "img": "/assets/img/cast/kim-hwan-hee.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Na Hong-jin"],
+      "screenwriter": ["Na Hong-jin"],
+      "budget": "$6,500,000",
+      "boxOffice": "$51,300,000"
+    }
+  },
+  {
+    "id": 12,
+    "title": "First Reformed",
+    "releaseDate": "2018-05-18",
+    "duration": "1h 53m",
+    "posterImage": "/assets/img/posters/first-reformed-poster.jpg",
+    "bannerImage": "/assets/img/banners/first-reformed-banner.jpg",
+    "synopsis": "Un pasteur en crise de foi accompagne un militant désespéré. La culpabilité environnementale rencontre la quête spirituelle. L’ascèse conduit au vertige.",
+    "tags": ["drama", "faith", "a24", "existential", "slow-burn", "psychological"],
+    "ratings": {
+      "imdb": 7.1,
+      "Allociné": 3.6
+    },
+    "cast": [
+      {
+        "name": "Ethan Hawke",
+        "role": "Ernst Toller",
+        "img": "/assets/img/cast/ethan-hawke.jpg"
+      },
+      {
+        "name": "Amanda Seyfried",
+        "role": "Mary Mensana",
+        "img": "/assets/img/cast/amanda-seyfried.jpg"
+      },
+      {
+        "name": "Philip Ettinger",
+        "role": "Michael Mensana",
+        "img": "/assets/img/cast/philip-ettinger.jpg"
+      },
+      {
+        "name": "Cedric Kyles",
+        "role": "Pasteur Jeffers",
+        "img": "/assets/img/cast/cedric-kyles.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Paul Schrader"],
+      "screenwriter": ["Paul Schrader"],
+      "budget": "$3,500,000",
+      "boxOffice": "$3,900,000"
+    }
+  },
+  {
+    "id": 13,
+    "title": "In the Mood for Love",
+    "releaseDate": "2000-09-29",
+    "duration": "1h 38m",
+    "posterImage": "/assets/img/posters/in-the-mood-for-love-poster.jpg",
+    "bannerImage": "/assets/img/banners/in-the-mood-for-love-banner.jpg",
+    "synopsis": "Hong Kong, 1962. Deux voisins découvrent l’infidélité de leurs conjoints. Une intimité naît dans la retenue. Le temps et le désir sculptent un amour impossible.",
+    "tags": ["romance", "drama", "asia", "period-piece", "auteur", "visual-style"],
+    "ratings": {
+      "imdb": 8.1,
+      "Allociné": 4.3
+    },
+    "cast": [
+      {
+        "name": "Tony Leung Chiu-wai",
+        "role": "Chow Mo-wan",
+        "img": "/assets/img/cast/tony-leung.jpg"
+      },
+      {
+        "name": "Maggie Cheung",
+        "role": "Su Li-zhen",
+        "img": "/assets/img/cast/maggie-cheung.jpg"
+      },
+      {
+        "name": "Rebecca Pan",
+        "role": "Mme Suen",
+        "img": "/assets/img/cast/rebecca-pan.jpg"
+      },
+      {
+        "name": "Lai Chen",
+        "role": "M. Ho",
+        "img": "/assets/img/cast/lai-chen.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Wong Kar-wai"],
+      "screenwriter": ["Wong Kar-wai"],
+      "budget": "$2,500,000",
+      "boxOffice": "$12,000,000"
+    }
+  },
+  {
+    "id": 14,
+    "title": "Portrait de la jeune fille en feu",
+    "releaseDate": "2019-09-18",
+    "duration": "2h 02m",
+    "posterImage": "/assets/img/posters/portrait-jeune-fille-en-feu-poster.jpg",
+    "bannerImage": "/assets/img/banners/portrait-jeune-fille-en-feu-banner.jpg",
+    "synopsis": "Une peintre doit réaliser en secret le portrait d’une jeune femme promise au mariage. L’observation se mue en passion. La mémoire devient tableau.",
+    "tags": ["romance", "drama", "period-piece", "france", "female-gaze", "art"],
+    "ratings": {
+      "imdb": 8.1,
+      "Allociné": 4.2
+    },
+    "cast": [
+      {
+        "name": "Noémie Merlant",
+        "role": "Marianne",
+        "img": "/assets/img/cast/noemie-merlant.jpg"
+      },
+      {
+        "name": "Adèle Haenel",
+        "role": "Héloïse",
+        "img": "/assets/img/cast/adele-haenel.jpg"
+      },
+      {
+        "name": "Luàna Bajrami",
+        "role": "Sophie",
+        "img": "/assets/img/cast/luana-bajrami.jpg"
+      },
+      {
+        "name": "Valeria Golino",
+        "role": "La Comtesse",
+        "img": "/assets/img/cast/valeria-golino.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Céline Sciamma"],
+      "screenwriter": ["Céline Sciamma"],
+      "budget": "$4,900,000",
+      "boxOffice": "$10,100,000"
+    }
+  },
+  {
+    "id": 15,
+    "title": "Drive",
+    "releaseDate": "2011-09-16",
+    "duration": "1h 40m",
+    "posterImage": "/assets/img/posters/drive-poster.jpg",
+    "bannerImage": "/assets/img/banners/drive-banner.jpg",
+    "synopsis": "Cascadeur taciturne le jour, chauffeur pour braquages la nuit. Une rencontre le pousse à s’exposer. La violence affleure sous la douceur des néons.",
+    "tags": ["neo-noir", "crime", "romance", "stylized", "la", "soundtrack"],
+    "ratings": {
+      "imdb": 7.8,
+      "Allociné": 4.0
+    },
+    "cast": [
+      {
+        "name": "Ryan Gosling",
+        "role": "Driver",
+        "img": "/assets/img/cast/ryan-gosling.jpg"
+      },
+      {
+        "name": "Carey Mulligan",
+        "role": "Irene",
+        "img": "/assets/img/cast/carey-mulligan.jpg"
+      },
+      {
+        "name": "Bryan Cranston",
+        "role": "Shannon",
+        "img": "/assets/img/cast/bryan-cranston.jpg"
+      },
+      {
+        "name": "Albert Brooks",
+        "role": "Bernie Rose",
+        "img": "/assets/img/cast/albert-brooks.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Nicolas Winding Refn"],
+      "screenwriter": ["Hossein Amini"],
+      "budget": "$15,000,000",
+      "boxOffice": "$81,400,000"
+    }
+  },
+  {
+    "id": 16,
+    "title": "Les Fils de l'homme",
+    "releaseDate": "2006-09-22",
+    "duration": "1h 49m",
+    "posterImage": "/assets/img/posters/les-fils-de-lhomme-poster.jpg",
+    "bannerImage": "/assets/img/banners/les-fils-de-lhomme-banner.jpg",
+    "synopsis": "Dans un futur stérile, l’humanité a cessé d’enfanter. Un homme désabusé doit protéger la seule femme enceinte. Une fuite à travers un monde en ruines.",
+    "tags": ["sci-fi", "dystopia", "one-shot", "long-take", "road-movie", "uk"],
+    "ratings": {
+      "imdb": 7.9,
+      "Allociné": 4.2
+    },
+    "cast": [
+      {
+        "name": "Clive Owen",
+        "role": "Theo Faron",
+        "img": "/assets/img/cast/clive-owen.jpg"
+      },
+      {
+        "name": "Julianne Moore",
+        "role": "Julian Taylor",
+        "img": "/assets/img/cast/julianne-moore.jpg"
+      },
+      {
+        "name": "Chiwetel Ejiofor",
+        "role": "Luke",
+        "img": "/assets/img/cast/chiwetel-ejiofor.jpg"
+      },
+      {
+        "name": "Michael Caine",
+        "role": "Jasper Palmer",
+        "img": "/assets/img/cast/michael-caine.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Alfonso Cuarón"],
+      "screenwriter": ["Alfonso Cuarón", "Timothy J. Sexton"],
+      "budget": "$76,000,000",
+      "boxOffice": "$70,500,000"
+    }
+  },
+  {
+    "id": 17,
+    "title": "The Fall",
+    "releaseDate": "2006-09-09",
+    "duration": "1h 57m",
+    "posterImage": "/assets/img/posters/the-fall-poster.jpg",
+    "bannerImage": "/assets/img/banners/the-fall-banner.jpg",
+    "synopsis": "Dans un hôpital des années 1920, un cascadeur blessé raconte une épopée à une fillette. La fiction sublime et trouble la réalité. Le merveilleux flirte avec la douleur.",
+    "tags": ["fantasy", "adventure", "meta", "visual-style", "period-piece", "cult"],
+    "ratings": {
+      "imdb": 7.8,
+      "Allociné": 3.8
+    },
+    "cast": [
+      {
+        "name": "Lee Pace",
+        "role": "Roy Walker",
+        "img": "/assets/img/cast/lee-pace.jpg"
+      },
+      {
+        "name": "Catinca Untaru",
+        "role": "Alexandria",
+        "img": "/assets/img/cast/catinca-untaru.jpg"
+      },
+      {
+        "name": "Justine Waddell",
+        "role": "Evelyn",
+        "img": "/assets/img/cast/justine-waddell.jpg"
+      },
+      {
+        "name": "Leo Bill",
+        "role": "Darwin",
+        "img": "/assets/img/cast/leo-bill.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Tarsem Singh"],
+      "screenwriter": ["Tarsem Singh", "Dan Gilroy", "Nico Soultanakis"],
+      "budget": "$30,000,000",
+      "boxOffice": "$3,700,000"
+    }
+  },
+  {
+    "id": 18,
+    "title": "L'Assassinat de Jesse James par le lâche Robert Ford",
+    "releaseDate": "2007-09-21",
+    "duration": "2h 40m",
+    "posterImage": "/assets/img/posters/jesse-james-poster.jpg",
+    "bannerImage": "/assets/img/banners/jesse-james-banner.jpg",
+    "synopsis": "La gloire crépusculaire du bandit Jesse James attire l’obsession du jeune Robert Ford. Admiration et jalousie se mêlent jusqu’au geste fatal. Une ballade mélancolique sur la légende et la trahison.",
+    "tags": ["western", "biopic", "slow-burn", "character-study", "period-piece", "cult"],
+    "ratings": {
+      "imdb": 7.5,
+      "Allociné": 3.9
+    },
+    "cast": [
+      {
+        "name": "Brad Pitt",
+        "role": "Jesse James",
+        "img": "/assets/img/cast/brad-pitt.jpg"
+      },
+      {
+        "name": "Casey Affleck",
+        "role": "Robert Ford",
+        "img": "/assets/img/cast/casey-affleck.jpg"
+      },
+      {
+        "name": "Sam Rockwell",
+        "role": "Charley Ford",
+        "img": "/assets/img/cast/sam-rockwell.jpg"
+      },
+      {
+        "name": "Mary-Louise Parker",
+        "role": "Zee James",
+        "img": "/assets/img/cast/mary-louise-parker.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Andrew Dominik"],
+      "screenwriter": ["Andrew Dominik"],
+      "budget": "$30,000,000",
+      "boxOffice": "$15,000,000"
+    }
+  },
+  {
+    "id": 19,
+    "title": "The Dark Knight",
+    "releaseDate": "2008-07-18",
+    "duration": "2h 32m",
+    "posterImage": "/assets/img/posters/the-dark-knight-poster.jpg",
+    "bannerImage": "/assets/img/banners/the-dark-knight-banner.jpg",
+    "synopsis": "Batman affronte le Joker, agent du chaos, dans une Gotham au bord de l’effondrement moral. Héros, loi et sacrifice se redéfinissent à chaque coup porté.",
+    "tags": ["superhero", "crime", "thriller", "dc", "psychological", "long"],
+    "ratings": {
+      "imdb": 9.0,
+      "Allociné": 4.6
+    },
+    "cast": [
+      {
+        "name": "Christian Bale",
+        "role": "Bruce Wayne / Batman",
+        "img": "/assets/img/cast/christian-bale.jpg"
+      },
+      {
+        "name": "Heath Ledger",
+        "role": "Joker",
+        "img": "/assets/img/cast/heath-ledger.jpg"
+      },
+      {
+        "name": "Aaron Eckhart",
+        "role": "Harvey Dent",
+        "img": "/assets/img/cast/aaron-eckhart.jpg"
+      },
+      {
+        "name": "Gary Oldman",
+        "role": "James Gordon",
+        "img": "/assets/img/cast/gary-oldman.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Christopher Nolan"],
+      "screenwriter": ["Jonathan Nolan", "Christopher Nolan", "David S. Goyer"],
+      "budget": "$185,000,000",
+      "boxOffice": "$1,006,000,000"
+    }
+  },
+  {
+    "id": 20,
+    "title": "Whiplash",
+    "releaseDate": "2014-10-10",
+    "duration": "1h 46m",
+    "posterImage": "/assets/img/posters/whiplash-poster.jpg",
+    "bannerImage": "/assets/img/banners/whiplash-banner.jpg",
+    "synopsis": "Un jeune batteur de jazz affronte l’exigence tyrannique d’un professeur. L’ambition frôle l’obsession. Le tempo devient duel.",
+    "tags": ["drama", "music", "psychological", "mentor", "intense", "indie"],
+    "ratings": {
+      "imdb": 8.5,
+      "Allociné": 4.5
+    },
+    "cast": [
+      {
+        "name": "Miles Teller",
+        "role": "Andrew Neiman",
+        "img": "/assets/img/cast/miles-teller.jpg"
+      },
+      {
+        "name": "J.K. Simmons",
+        "role": "Terence Fletcher",
+        "img": "/assets/img/cast/jk-simmons.jpg"
+      },
+      {
+        "name": "Paul Reiser",
+        "role": "Jim Neiman",
+        "img": "/assets/img/cast/paul-reiser.jpg"
+      },
+      {
+        "name": "Melissa Benoist",
+        "role": "Nicole",
+        "img": "/assets/img/cast/melissa-benoist.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Damien Chazelle"],
+      "screenwriter": ["Damien Chazelle"],
+      "budget": "$3,300,000",
+      "boxOffice": "$49,000,000"
+    }
+  },
+  {
+    "id": 21,
+    "title": "La Liste de Schindler",
+    "releaseDate": "1993-12-15",
+    "duration": "3h 15m",
+    "posterImage": "/assets/img/posters/schindlers-list-poster.jpg",
+    "bannerImage": "/assets/img/banners/schindlers-list-banner.jpg",
+    "synopsis": "Pendant la Seconde Guerre mondiale, un industriel allemand sauve des centaines de juifs en les employant. La compassion s’oppose au système d’extermination.",
+    "tags": ["war", "biopic", "holocaust", "historical", "drama", "classic"],
+    "ratings": {
+      "imdb": 9.0,
+      "Allociné": 4.7
+    },
+    "cast": [
+      {
+        "name": "Liam Neeson",
+        "role": "Oskar Schindler",
+        "img": "/assets/img/cast/liam-neeson.jpg"
+      },
+      {
+        "name": "Ben Kingsley",
+        "role": "Itzhak Stern",
+        "img": "/assets/img/cast/ben-kingsley.jpg"
+      },
+      {
+        "name": "Ralph Fiennes",
+        "role": "Amon Göth",
+        "img": "/assets/img/cast/ralph-fiennes.jpg"
+      },
+      {
+        "name": "Caroline Goodall",
+        "role": "Emilie Schindler",
+        "img": "/assets/img/cast/caroline-goodall.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Steven Spielberg"],
+      "screenwriter": ["Steven Zaillian"],
+      "budget": "$22,000,000",
+      "boxOffice": "$322,200,000"
+    }
+  },
+  {
+    "id": 22,
+    "title": "Retour vers le futur",
+    "releaseDate": "1985-07-03",
+    "duration": "1h 56m",
+    "posterImage": "/assets/img/posters/retour-vers-le-futur-poster.jpg",
+    "bannerImage": "/assets/img/banners/retour-vers-le-futur-banner.jpg",
+    "synopsis": "Marty McFly voyage accidentellement en 1955 et doit s’assurer que ses parents tombent amoureux. Le continuum espace-temps n’aime pas les paradoxes.",
+    "tags": ["sci-fi", "adventure", "time-travel", "comedy", "80s", "cult"],
+    "ratings": {
+      "imdb": 8.5,
+      "Allociné": 4.6
+    },
+    "cast": [
+      {
+        "name": "Michael J. Fox",
+        "role": "Marty McFly",
+        "img": "/assets/img/cast/michael-j-fox.jpg"
+      },
+      {
+        "name": "Christopher Lloyd",
+        "role": "Dr. Emmett Brown",
+        "img": "/assets/img/cast/christopher-lloyd.jpg"
+      },
+      {
+        "name": "Lea Thompson",
+        "role": "Lorraine Baines",
+        "img": "/assets/img/cast/lea-thompson.jpg"
+      },
+      {
+        "name": "Crispin Glover",
+        "role": "George McFly",
+        "img": "/assets/img/cast/crispin-glover.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Robert Zemeckis"],
+      "screenwriter": ["Robert Zemeckis", "Bob Gale"],
+      "budget": "$19,000,000",
+      "boxOffice": "$388,800,000"
+    }
+  },
+  {
+    "id": 23,
+    "title": "La Planète des singes : L'Affrontement",
+    "releaseDate": "2014-07-11",
+    "duration": "2h 10m",
+    "posterImage": "/assets/img/posters/dawn-of-the-planet-of-the-apes-poster.jpg",
+    "bannerImage": "/assets/img/banners/dawn-of-the-planet-of-the-apes-banner.jpg",
+    "synopsis": "Une communauté de singes évolués menée par César rencontre des survivants humains. Méfiance, diplomatie et trahison. La paix est fragile.",
+    "tags": ["sci-fi", "post-apocalyptic", "blockbuster", "apes", "conflict", "sequel"],
+    "ratings": {
+      "imdb": 7.6,
+      "Allociné": 4.0
+    },
+    "cast": [
+      {
+        "name": "Andy Serkis",
+        "role": "Caesar",
+        "img": "/assets/img/cast/andy-serkis.jpg"
+      },
+      {
+        "name": "Jason Clarke",
+        "role": "Malcolm",
+        "img": "/assets/img/cast/jason-clarke.jpg"
+      },
+      {
+        "name": "Keri Russell",
+        "role": "Ellie",
+        "img": "/assets/img/cast/keri-russell.jpg"
+      },
+      {
+        "name": "Toby Kebbell",
+        "role": "Koba",
+        "img": "/assets/img/cast/toby-kebbell.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Matt Reeves"],
+      "screenwriter": ["Mark Bomback", "Rick Jaffa", "Amanda Silver"],
+      "budget": "$170,000,000",
+      "boxOffice": "$710,600,000"
+    }
+  },
+  {
+    "id": 24,
+    "title": "Moulin Rouge!",
+    "releaseDate": "2001-06-01",
+    "duration": "2h 07m",
+    "posterImage": "/assets/img/posters/moulin-rouge-poster.jpg",
+    "bannerImage": "/assets/img/banners/moulin-rouge-banner.jpg",
+    "synopsis": "Un poète tombe amoureux d’une courtisane dans un cabaret parisien fin-de-siècle. L’amour se heurte au spectacle et au destin.",
+    "tags": ["musical", "romance", "drama", "paris", "visual-style", "tragicomedy"],
+    "ratings": {
+      "imdb": 7.6,
+      "Allociné": 3.9
+    },
+    "cast": [
+      {
+        "name": "Ewan McGregor",
+        "role": "Christian",
+        "img": "/assets/img/cast/ewan-mcgregor.jpg"
+      },
+      {
+        "name": "Nicole Kidman",
+        "role": "Satine",
+        "img": "/assets/img/cast/nicole-kidman.jpg"
+      },
+      {
+        "name": "John Leguizamo",
+        "role": "Toulouse-Lautrec",
+        "img": "/assets/img/cast/john-leguizamo.jpg"
+      },
+      {
+        "name": "Jim Broadbent",
+        "role": "Harold Zidler",
+        "img": "/assets/img/cast/jim-broadbent.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Baz Luhrmann"],
+      "screenwriter": ["Baz Luhrmann", "Craig Pearce"],
+      "budget": "$52,500,000",
+      "boxOffice": "$179,200,000"
+    }
+  },
+  {
+    "id": 25,
+    "title": "Poetry",
+    "releaseDate": "2010-05-13",
+    "duration": "2h 19m",
+    "posterImage": "/assets/img/posters/poetry-poster.jpg",
+    "bannerImage": "/assets/img/banners/poetry-banner.jpg",
+    "synopsis": "Une grand-mère découvre la poésie tandis qu’un drame éclate autour de son petit-fils. La beauté des mots affronte la brutalité du réel.",
+    "tags": ["drama", "asia", "literary", "intimate", "character-study", "award-winning"],
+    "ratings": {
+      "imdb": 7.8,
+      "Allociné": 3.8
+    },
+    "cast": [
+      {
+        "name": "Yoon Jeong-hee",
+        "role": "Yang Mi-ja",
+        "img": "/assets/img/cast/yoon-jeong-hee.jpg"
+      },
+      {
+        "name": "Lee David",
+        "role": "Jong-wook",
+        "img": "/assets/img/cast/lee-david.jpg"
+      },
+      {
+        "name": "Ahn Nae-sang",
+        "role": "Mr. Ahn",
+        "img": "/assets/img/cast/ahn-nae-sang.jpg"
+      },
+      {
+        "name": "Kim Hee-ra",
+        "role": "Mr. Kang",
+        "img": "/assets/img/cast/kim-hee-ra.jpg"
+      }
+    ],
+    "details": {
+      "director": ["Lee Chang-dong"],
+      "screenwriter": ["Lee Chang-dong"],
+      "budget": "$2,000,000",
+      "boxOffice": "$1,400,000"
+    }
+  }
+]
